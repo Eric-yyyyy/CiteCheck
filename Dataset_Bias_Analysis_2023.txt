@@ -1,0 +1,12 @@
+Title: Dataset Bias and Its Impact on Model Generalization
+Authors: Lopez M.; Berger T.
+Year: 2023
+Venue: International Conference on Machine Learning
+
+Dataset bias remains a major obstacle in creating robust machine learning systems. Models trained on narrow distributions often fail to generalize to slightly shifted or real-world data.
+
+Empirical evidence indicates that even minor changes in demographic composition or domain-specific attributes can cause accuracy drops exceeding 25%. This effect is particularly significant in vision and language classification tasks.
+
+Several mitigation approaches have been proposed, including data augmentation, domain adaptation, and reweighting strategies. Despite their effectiveness, many techniques introduce additional computational cost or require manual supervision.
+
+Our analysis suggests that continuous monitoring of dataset drift and adaptive retraining pipelines are essential for maintaining long-term model reliability.

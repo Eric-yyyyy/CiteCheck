@@ -1,0 +1,12 @@
+Title: Understanding Hallucinations in Large Language Models
+Authors: Chen Y.; Kumar R.; Smith J.
+Year: 2024
+Venue: Journal of Computational Linguistics
+
+Large language models often generate statements that sound plausible but are factually incorrect. These errors, commonly referred to as hallucinations, arise from patterns learned during pretraining rather than grounded reasoning.
+
+Recent studies demonstrate that hallucination frequency varies significantly across task types. Question answering and summarization tend to show higher hallucination rates, especially when the model encounters ambiguous or low-resource topics.
+
+Mitigation techniques include retrieval augmentation, reinforcement learning from human feedback, and prompt-based grounding constraints. However, no single approach fully eliminates hallucinations, and performance varies widely depending on dataset characteristics.
+
+Our experiments show that combining retrieval-based calibration with lightweight verifier models reduces hallucination by up to 37% in open-domain generation tasks. These findings highlight the importance of hybrid architectures that integrate generation and verification components.
